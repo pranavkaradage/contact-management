@@ -1,0 +1,11 @@
+# React (frontend)
+contactmangment/node_modules/
+contactmangment/build/
+contactmangment/.env
+
+# Django (backend)
+cmbackend/venv/
+cmbackend/__pycache__/
+cmbackend/**/*.pyc
+cmbackend/db.sqlite3
+cmbackend/.env
